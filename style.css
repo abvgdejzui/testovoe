@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+p {
+  margin: 0;
+  padding: 0;
+  font-family: "Playfair Display", serif;
+}
+
+
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  height: 60px;
+  background-color: #DBDBDB;
+}
+
+main {
+  flex-grow: 1;
+  max-width: 1232px;
+  margin: 0 auto;
+  border-right: #F2ECEC solid 24px;
+  border-left: #F2ECEC solid 24px;
+}
+
+.content__title {
+  padding-top: 38px;
+  color: #3C3C3B;
+  font-weight: 700;
+  font-size: clamp(2.25rem, 2.0769rem + 0.7692vw, 3rem);
+  line-height: 1.2;
+}
+
+.content__info {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 3em;
+  margin-top: 18px;
+  border: 0.8px solid #000;
+  border-radius: 10px;
+  overflow: hidden;
+
+}
+
+.content__text {
+  padding: 22px 23px 27px 0;
+  font-weight: 400;
+  font-size: clamp(0.75rem, 0.7212rem + 0.1282vw, 0.875rem);
+  line-height: 1.2;
+}
+
+.content__text p:not(:last-child) {
+  padding-bottom: 14px;
+}
+
+.content__text--accent {
+  color: #050FD2;
+}
+
+.content__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.footer {
+  height: 60px;
+  background-color: #DBDBDB;
+}
+
+@media (width <=1280px) {
+  main {
+    border: none;
+    padding: 0 15px;
+  }
+}
+
+@media (width <=960px) {
+  .content__title {
+    padding-top: 24px;
+  }
+
+  .content__info {
+    display: block;
+    margin-bottom: 180px;
+  }
+
+  .content__image {
+    width: 100%;
+  }
+
+  .content__text {
+    padding: 12px 10px 10px 12px;
+  }
+}
